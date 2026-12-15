@@ -41,9 +41,6 @@ export const PEOPLE: Person[] = [
   { id: 'jason-steinberg', name: 'Jason Steinberg', cred: 'SIOR', title: 'Managing Partner / Brokerage', dept: 'brokerage', parent: 'matt-levin',
     email: 'jsteinberg@ecrtx.com', phone: '512-505-0004', mobile: '512-350-9102', linkedin: LI('jason-steinberg-sior-77aa2111'),
     photo: '/Jason_Steinberg_-_Square.jpg', bio: BIO('jason-steinberg') },
-  { id: 'brian-velazquez', name: 'Brian Velazquez', cred: '', title: 'Research Analyst', dept: 'operations', parent: 'matt-levin',
-    email: 'bvelazquez@ecrtx.com', phone: '512-505-2769', mobile: '512-998-9396', linkedin: LI('brian-velazquez'),
-    photo: '/Brian_Velazquez_-_Square.jpg', bio: BIO('brian-velazquez') },
   { id: 'gage-berne', name: 'Gage Berne', cred: '', title: 'Research Analyst', dept: 'operations', parent: 'matt-levin',
     email: 'gberne@ecrtx.com', phone: '512-505-2755', mobile: '210-416-6691', linkedin: LI('gage-berne'),
     photo: '/Gage_Berne_-_Square.jpg', bio: BIO('gage-berne') },
@@ -103,6 +100,9 @@ export const PEOPLE: Person[] = [
   { id: 'stephen-mcmillen', name: 'Stephen McMillen', cred: '', title: 'Brokerage Advisor', dept: 'brokerage', parent: 'jason-steinberg',
     email: 'smcmillen@ecrtx.com', phone: '512-505-2760', mobile: '949-922-2876', linkedin: LI('stephen-mcmillen7'),
     photo: '/Stephen_McMillen_-_Square.jpg', bio: BIO('stephen-mcmillen') },
+  { id: 'brian-velazquez', name: 'Brian Velazquez', cred: '', title: 'Brokerage Advisor', dept: 'brokerage', parent: 'jason-steinberg',
+    email: 'bvelazquez@ecrtx.com', phone: '512-505-2769', mobile: '512-998-9396', linkedin: LI('brian-velazquez'),
+    photo: '/Brian_Velazquez_-_Square.jpg', bio: BIO('brian-velazquez') },
 
   // --- Operations (under Jennifer Schwartz) ---
   { id: 'emily-staples', name: 'Emily Staples', cred: '', title: 'Brokerage Coordinator', dept: 'operations', parent: 'jennifer-schwartz',
