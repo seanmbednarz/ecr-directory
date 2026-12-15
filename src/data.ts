@@ -129,14 +129,14 @@ export const PEOPLE: Person[] = [
 
   // --- Property Management (under Franziska Jackson) ---
 
-  { id: 'michelle-ackermann', name: 'Michelle Ackermann', cred: 'CPM, RPA', title: 'Associate Director', dept: 'management', parent: 'franziska-jackson',
+  { id: 'michelle-ackermann', name: 'Michelle Ackermann', cred: 'CPM, RPA', title: 'Associate Director of Property Management', dept: 'management', parent: 'franziska-jackson',
     email: 'mackermann@ecrtx.com', phone: '512-505-0884', mobile: '512-284-6845', linkedin: LI('michelle-ackermann-cpm-rpa-a933a622'),
     photo: '/Michelle_Ackermann_-_Square.jpg', bio: BIO('michelle-ackermann') },
   { id: 'danielle-ortiz', name: 'Danielle Ortiz', cred: '', title: 'Senior Property Manager', dept: 'management', parent: 'franziska-jackson',
     email: 'dortiz@ecrtx.com', phone: '512-505-0946', mobile: '408-605-5471', linkedin: LI('danielle-black-69097610'),
     photo: '/Danielle_Black_-_Square.jpg', bio: BIO('danielle-ortiz') },
   { id: 'angela-odom-brown', name: 'Angela Odom-Brown', cred: '', title: 'Senior Property Manager', dept: 'management', parent: 'franziska-jackson',
-    email: 'abrown@ecrtx.com', phone: '512-505-0026', mobile: '386-451-7144', linkedin: LI('angela-odom-brown-83563999'),
+    email: 'aodombrown@ecrtx.com', phone: '512-505-0026', mobile: '386-451-7144', linkedin: LI('angela-odom-brown-83563999'),
     photo: '/Angela_Odom-Brown_-_Square.jpg', bio: BIO('angela-odom-brown') },
   { id: 'chris-standard', name: 'Chris Standard', cred: '', title: 'Property Manager', dept: 'management', parent: 'franziska-jackson',
     email: 'cstandard@ecrtx.com', phone: '512-505-0023', mobile: '512-779-3235', linkedin: LI('chris-standard-891402125'),
@@ -181,17 +181,17 @@ export const PEOPLE: Person[] = [
     email: 'rtamayo@ecrtx.com', phone: '512-505-2764', mobile: '512-750-5945', linkedin: LI('ryan-tamayo-3279a5183'),
     photo: '/Ryan_Tamayo_-_Square.jpg', bio: BIO('ryan-tamayo') },
   { id: 'daniel-segura', name: 'Daniel Segura', cred: '', title: 'Building Engineer', dept: 'management', parent: 'angela-odom-brown',
-    email: 'dsegura@ecrtx.com', phone: '512-505-9042', mobile: '512-815-6070', linkedin: '',
+    email: 'dsegura@ecrtx.com', phone: '512-505-0942', mobile: '512-815-6070', linkedin: '',
     photo: '/Daniel_Segura_-_Square.jpg', bio: BIO('daniel-segura') },
   // Danielle Ortiz
   { id: 'cesar-sanchez', name: 'Cesar Sanchez', cred: '', title: 'Building Engineer', dept: 'management', parent: 'danielle-ortiz',
     email: 'csanchez@ecrtx.com', phone: '512-505-2766', mobile: '512-545-4411', linkedin: '',
     photo: '/Cesar_Sanchez_-_Square.jpg', bio: BIO('cesar-sanchez') },
   { id: 'mike-bartz', name: 'Mike Bartz', cred: '', title: 'Chief Engineer', dept: 'management', parent: 'danielle-ortiz',
-    email: 'mbartz@ecrtx.com', phone: '', mobile: '512-497-8066', linkedin: '',
+    email: 'mbartz@ecrtx.com', phone: '512-505-0941', mobile: '512-497-8066', linkedin: '',
     photo: '/Mike_Bartz_-_Square.jpg', bio: BIO('mike-bartz') },
   { id: 'jose-vazquez', name: 'Jose Vazquez', cred: '', title: 'Building Engineer', dept: 'management', parent: 'danielle-ortiz',
-    email: 'jvazquez@ecrtx.com', phone: '', mobile: '512-767-3468', linkedin: '',
+    email: 'jvazquez@ecrtx.com', phone: '512-505-0941', mobile: '512-767-3468', linkedin: '',
     photo: '/Jose_Vazquez_-_Square.jpg', bio: BIO('jose-vazquez') },
   // Michelle Ackermann
   { id: 'angel-garcia', name: 'Angel Garcia', cred: '', title: 'Building Engineer', dept: 'management', parent: 'michelle-ackermann',
